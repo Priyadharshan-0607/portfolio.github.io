@@ -1,0 +1,1027 @@
+﻿<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta http-equiv="x-ua-compatible" content="ie=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="description"
+      content="Data Scientist and Analyst Portfolio of Tufan Kundu. Detailed projects, skills, and experience in Data Science, Machine Learning, and Analytics.">
+   <meta name="keywords"
+      content="Data Scientist, Data Analyst, Portfolio, Machine Learning, Python, SQL, AI, Deep Learning">
+   <meta name="author" content="Tufan Kundu">
+
+   <!-- Site Title -->
+   <title>Tufan Kundu Portfolio</title>
+
+   <link rel="apple-touch-icon" href="assets/img/logo.webp">
+   <link rel="shortcut icon" type="image/png" href="assets/img/logo.webp">
+
+   <!-- CSS here -->
+   <!-- CSS here -->
+   <link rel="stylesheet" href="assets/css/animate.min.css">
+   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+   <link rel="stylesheet" href="assets/css/font-awesome-pro.min.css">
+   <link rel="stylesheet" href="assets/css/flaticon_gerold.css">
+   <link rel="stylesheet" href="assets/css/backToTop.css">
+   <link rel="stylesheet" href="assets/css/odometer-theme-default.css">
+   <link rel="stylesheet" href="assets/css/main.css">
+   <link rel="stylesheet" href="assets/css/project_buttons.css">
+   <link rel="stylesheet" href="assets/css/light-mode.css">
+   <link rel="stylesheet" href="assets/css/responsive.css">
+   <link rel="stylesheet" href="assets/css/enhancements.css">
+   <style>
+      /* Category Filter Buttons */
+      .portfolio-filter {
+         margin-bottom: 50px;
+      }
+
+      .filter-button-group {
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 15px;
+         padding: 0 20px;
+      }
+
+      .filter-button-group button {
+         border: none;
+         padding: 12px 28px;
+         font-size: 15px;
+         font-weight: 600;
+         color: var(--tj-white);
+         background: linear-gradient(135deg,
+               var(--tj-theme-primary) 0%,
+               var(--tj-theme-secondary) 100%);
+         border-radius: 25px;
+         cursor: pointer;
+         transition: all 0.3s ease;
+         position: relative;
+         overflow: hidden;
+      }
+
+      .filter-button-group button:hover {
+         transform: translateY(-2px);
+         box-shadow: 0 5px 15px rgba(135, 80, 247, 0.4);
+      }
+
+      .filter-button-group button.active {
+         background: linear-gradient(135deg,
+               var(--tj-theme-secondary) 0%,
+               var(--tj-theme-primary) 100%);
+         box-shadow: 0 5px 20px rgba(135, 80, 247, 0.6);
+      }
+
+      /* Mobile Responsive */
+      @media only screen and (max-width: 767px) {
+         .filter-button-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            padding: 0 15px;
+         }
+
+         .filter-button-group button {
+            padding: 10px 16px;
+            font-size: 13px;
+            width: 100%;
+         }
+
+         .portfolio-filter {
+            margin-bottom: 35px;
+         }
+      }
+
+      @media only screen and (min-width: 768px) and (max-width: 991px) {
+         .filter-button-group button {
+            padding: 11px 22px;
+            font-size: 14px;
+         }
+      }
+   </style>
+</head>
+
+<body>
+   <!-- Preloader Area Start -->
+   <div class="preloader">
+      <svg viewbox="0 0 1000 1000" preserveaspectratio="none">
+         <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+      </svg>
+
+      <div class="preloader-heading">
+         <div class="load-text">
+            <span>L</span>
+            <span>o</span>
+            <span>a</span>
+            <span>d</span>
+            <span>i</span>
+            <span>n</span>
+            <span>g</span>
+         </div>
+      </div>
+   </div>
+   <!-- Preloader Area End -->
+
+   <!-- start: Back To Top -->
+   <div class="progress-wrap" id="scrollUp">
+      <svg class="progress-circle svg-content" width="100%" height="100%" viewbox="-1 -1 102 102">
+         <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+      </svg>
+   </div>
+   <!-- end: Back To Top -->
+
+   <!-- HEADER START -->
+   <header class="tj-header-area header-absolute">
+      <div class="container">
+         <div class="row">
+            <div class="col-12 d-flex flex-wrap align-items-center">
+               <div class="logo-box">
+                  <a href="index.html">
+                     <img src="" alt="" loading="lazy">
+                  </a>
+               </div>
+
+               <div class="header-info-list d-none d-md-inline-block">
+                  <ul class="ul-reset">
+                     <li><a href="mailto:priyadharshan.p2024@gmail.com">priyadharshan.p2024@gmail.com</a></li>
+                  </ul>
+               </div>
+               <div class="header-menu">
+                  <nav>
+                     <ul>
+                        <li><a href="#about-section">About</a></li>
+                        <li><a href="#resume-section">Resume</a></li>
+                        <li><a href="#certification-section">Certifications</a></li>
+                        <li><a href="#skills-section">Skills</a></li>
+                        <li><a href="#project-section">Projects</a></li>
+                        <li><a href="#contact-section">Contact</a></li>
+                     </ul>
+                  </nav>
+               </div>
+               <div class="header-button">
+                  <a href="https://www.linkedin.com/in/priyadharshan-p-0b6794385/" target="_blank"
+                     class="btn tj-btn-primary">Let's Connect!</a>
+               </div>
+               <div class="menu-bar d-lg-none">
+                  <button>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                  </button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <header class="tj-header-area header-2 header-sticky sticky-out">
+      <div class="container">
+         <div class="row">
+            <div class="col-12 d-flex flex-wrap align-items-center">
+               <div class="logo-box">
+                  <a href="index.html">
+                     <img src="" alt="" loading="lazy">
+                  </a>
+               </div>
+
+               <div class="header-info-list d-none d-md-inline-block">
+                  <ul class="ul-reset">
+                     <li><a href="mailto:priyadharshan.p2024@gmail.com">priyadharshan.p2024@gmail.com</a></li>
+                  </ul>
+               </div>
+
+               <div class="header-menu">
+                  <nav>
+                     <ul>
+                        <li><a href="#about-section">About</a></li>
+                        <li><a href="#resume-section">Resume</a></li>
+                        <li><a href="#certification-section">Certifications</a></li>
+                        <li><a href="#skills-section">Skills</a></li>
+                        <li><a href="#project-section">Projects</a></li>
+                        <li><a href="#contact-section">Contact</a></li>
+                     </ul>
+                  </nav>
+               </div>
+               <div class="header-button">
+                  <a href="https://www.linkedin.com/in/priyadharshan-p-0b6794385/" target="_blank"
+                     class="btn tj-btn-primary">Let's Connect!</a>
+               </div>
+
+
+               <div class="menu-bar d-lg-none">
+                  <button>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                  </button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <!-- HEADER END -->
+
+   <main class="site-content" id="content">
+      <!-- HERO SECTION START -->
+      <section class="hero-section d-flex align-items-center" id="about-section">
+         <div class="intro_text">
+            <svg viewbox="0 0 1320 300">
+               <text x="50%" y="50%" text-anchor="middle">HI</text>
+            </svg>
+         </div>
+         <div class="container">
+            <div class="row align-items-center">
+               <div class="col-md-6">
+                  <div class="hero-content-box">
+                     <span class="hero-sub-title">Priyadharshan P</span>
+                     <h1 class="hero-title">Data Analyst</h1>
+                     <div class="hero-subtitle">
+                        <span class="current-role">Data Science Intern @ Future Intern</span>
+                     </div>
+                     <br>
+                     <p class="lead">
+                        Turning complex data into actionable insights through machine learning and analytics.
+                        <br><br>
+                     </p>
+                     <div class="button-box d-flex flex-wrap align-items-center">
+                        <a href="https://drive.google.com/file/d/1yUmyPtDwV6pnGB8Q_L5N5-ynFlcI2o8c/view?usp=drivesdk"
+                           class="btn tj-btn-secondary" target="_blank">Download Resume <i
+                              class="flaticon-download"></i></a>
+                        <ul class="ul-reset social-icons">
+                           <li>
+                              <a href="https://www.linkedin.com/in/priyadharshan-p-0b6794385/" target="_blank"
+                                 aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                           </li>
+                           <li>
+                              <a href="https://github.com/Priyadharshan-0607" target="_blank" aria-label="GitHub Profile"><i
+                                    class="fa-brands fa-github"></i></a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-6">
+                  <div class="hero-image-box text-center">
+                     <img src="assets/img/hero/myimage.jpeg" alt="Priyadharshan - Data Analyst" loading="eager">
+                  </div>
+               </div>
+            </div>
+            <div class="funfact-area">
+               <div class="row">
+
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer" data-count="5">0</span>+</div>
+                        <div class="text">Projects <br>Completed</div>
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- HERO SECTION END -->
+
+      <!-- SERVICES SECTION START -->
+      <section class="services-section" id="services-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">What I Do</h2>
+                     <p class="wow fadeInUp" data-wow-delay=".4s">
+                        Leveraging data to drive innovation and efficiency.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="row">
+               <div class="col-lg-4 col-md-6">
+                  <div class="service-item wow fadeInUp" data-wow-delay=".5s">
+                     <div class="service-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                     </div>
+                     <h3 class="service-title">Data Analysis & Visualization</h3>
+                     <p class="service-desc">
+                        Transform raw data into meaningful insights using Python, SQL, Power BI, and Tableau to support
+                        data-driven decisions.
+                     </p>
+                  </div>
+               </div>
+               <div class="col-lg-4 col-md-6">
+                  <div class="service-item wow fadeInUp" data-wow-delay=".6s">
+                     <div class="service-icon">
+                        <i class="flaticon-web-design"></i>
+                     </div>
+                     <h3 class="service-title">Machine Learning Solutions</h3>
+                     <p class="service-desc">
+                        Design and build predictive models using Scikit-learn, TensorFlow, and PyTorch to solve
+                        real-world problems.
+                     </p>
+                  </div>
+               </div>
+               
+            </div>
+         </div>
+      </section>
+      <!-- SERVICES SECTION END -->
+
+
+      <!-- PORTFOLIO SECTION START -->
+      <section class="portfolio-section" id="about-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">About Me</h2>
+                     <p class="wow fadeInUp" data-wow-delay=".4s">
+                       I'm a Postgraduate Data Science student at VIT
+Vellore with a strong foundation in computer applications and a passion for transforming raw data into meaningful insights.
+                     </p>
+                     
+                  </div>
+               </div>
+            </div>
+
+
+
+
+
+            <!-- RESUME SECTION START -->
+            <section class="resume-section" id="resume-section">
+               <div class="container">
+                  <div class="row">
+                     <div class="col-md-6">
+                        <div class="section-header wow fadeInUp" data-wow-delay=".3s">
+                           <h2 class="section-title"><i class="flaticon-recommendation"></i> My Experience</h2>
+                        </div>
+
+
+                        <div class="resume-widget">
+                           <div class="resume-item wow fadeInLeft" data-wow-delay=".4s">
+                              <div class="time">Sept 2025 - Oct 2025</div>
+                              <h3 class="resume-title">Data Science Intern</h3>
+                              <div class="institute"><a href="" target="_blank"
+                                    style="text-decoration: none; color: inherit; cursor: pointer;">Future Intern,
+                                    Remote</a>
+                              </div>
+                           </div>
+
+
+
+                                    </div>
+
+                     </div>
+                     <div class="col-md-6">
+                        <div class="section-header wow fadeInUp" data-wow-delay=".4s">
+                           <h2 class="section-title"><i class="flaticon-graduation-cap"></i> My Education</h2>
+                        </div>
+
+                        <div class="resume-widget">
+                           <div class="resume-item wow fadeInRight" data-wow-delay=".6s">
+                              <h3 class="resume-title">M.Sc Data Science</h3>
+                              <div class="institute">Vellore Institute of Technology(VIT), Vellore</div>
+                              <div class="time">2024 - 2026</div>
+                              <br>
+                              <div class="institute">CGPA: 8.10</div>
+                           </div>
+                           <div class="resume-item wow fadeInRight" data-wow-delay=".6s">
+                              <h3 class="resume-title">B.ca Computer Application</h3>
+                              <div class="institute">Vellore Institute of Technology(VIT), Vellore</div>
+                              <div class="time">2021 - 2024</div>
+                              <br>
+                              <div class="institute">CGPA: 8.47</div>
+                           </div>
+                           <div class="resume-item wow fadeInRight" data-wow-delay=".7s">
+                              <h3 class="resume-title">Higher Secondary Education</h3>
+                              <div class="institute">Seventh Day Adventist School</div>
+                              <div class="time">2020-2021</div>
+                              <br>
+                              <div class="institute">82.10%</div>
+                           </div>
+                           <div class="resume-item wow fadeInRight" data-wow-delay=".8s">
+                              <h3 class="resume-title">Secondary Education</h3>
+                              <div class="institute">Seventh Day Adventist School</div>
+                              <div class="time">2018-2019</div>
+                              <br>
+                              <div class="institute">72.10%</div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <!-- RESUME SECTION END -->
+
+            <!-- CERTIFICATION SECTION START -->
+            <section class="blog-section" id="certification-section">
+               <div class="container">
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="section-header text-center">
+                           <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">Certifications</h2>
+                           <p class="wow fadeInUp" data-wow-delay=".4s">
+                              Below are the certificates of some courses I have completed.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="row">
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1ctaxd438Dzni5YNyn6kEqjjTLRxj19Et/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/UI UX Bootcamp Certificate.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1ctaxd438Dzni5YNyn6kEqjjTLRxj19Et/view?usp=drive_link"
+                                    target="_blank">UI UX Bootcamp Certificate</a></h3>
+                              <br>
+                              <div class="institute">Bootcamp</div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1b-uE9Gai1l0GUub9YVvpnsFvFW6w7F5Z/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/Java Bootcamp Certificate.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1b-uE9Gai1l0GUub9YVvpnsFvFW6w7F5Z/view?usp=drive_link"
+                                    target="_blank">Java Bootcamp Certificate</a></h3>
+                              <br>
+                              <div class="institute">Bootcamp</div>
+                           </div>
+                        </div>
+                     </div>
+
+
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1_etftuQ7ZUFnoO4khBZ1oWw-M0ssfsCB/view?usp=drive_link" target="_blank">
+                                 <img src="assets/img/certification/Powerbi.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a href="https://drive.google.com/file/d/1_etftuQ7ZUFnoO4khBZ1oWw-M0ssfsCB/view?usp=drive_link"
+                                    target="_blank">Powerbi</a></h3>
+                              <br>
+                              <div class="institute">Simplilearn</div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1rp55vqnzRgFP35GpwByfExT7r8eq40YV/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/Nexus Info certification .jpg" alt=""
+                                    loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1rp55vqnzRgFP35GpwByfExT7r8eq40YV/view?usp=drive_link"
+                                    target="_blank">Nexus Info certification </a></h3>
+                              <br>
+                              <div class="institute">Nexus Info</div>
+                           </div>
+                        </div>
+                     </div>
+
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1KBb55mTqJnCvORyU4Joh8312ZDxLSW53/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/Certificate _ SkillsBuild.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1KBb55mTqJnCvORyU4Joh8312ZDxLSW53/view?usp=drive_link"
+                                    target="_blank">Certificate _ SkillsBuild</a></h3>
+                              <br>
+                              <div class="institute">SkillsBuild</div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1KM9SKCrPercnt5dZBRfYKAXIaV9kiIV2/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/GenAi Data Analytics.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1KM9SKCrPercnt5dZBRfYKAXIaV9kiIV2/view?usp=drive_link"
+                                    target="_blank">GenAi Data Analytics</a></h3>
+                              <br>
+                              <div class="institute">Data Analytics</div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1QfyslIMfSivjV-fOP_9OSkfdETxmAJPq/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/IBM AI.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1QfyslIMfSivjV-fOP_9OSkfdETxmAJPq/view?usp=drive_link"
+                                    target="_blank">IBM AI</a></h3>
+                              <br>
+                              <div class="institute">SkillsBuild</div>
+                           </div>
+                        </div>
+                     </div>
+
+                    
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1JMXVFisoGTfrww_Nse7W8Owm-xLd4pls/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/Furure Intern.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1JMXVFisoGTfrww_Nse7W8Owm-xLd4pls/view?usp=drive_link"
+                                    target="_blank">Data science</a></h3>
+                              <br>
+                              <div class="institute">Furure Intern</div>
+                           </div>
+                        </div>
+                     </div>
+
+
+                     <div class="col-lg-4 col-md-6">
+                        <div class="blog-item wow fadeInUp" data-wow-delay=".5s">
+                           <div class="blog-thumb">
+                              <a href="https://drive.google.com/file/d/1yDJNJOKCpeEOhsGY-rRszQjjdsU88jW6/view?usp=drive_link"
+                                 target="_blank">
+                                 <img src="assets/img/certification/Conservation Economics Ntpl.jpg" alt="" loading="lazy">
+                              </a>
+                           </div>
+                           <div class="blog-content">
+                              <h3 class="blog-title"><a
+                                    href="https://drive.google.com/file/d/1yDJNJOKCpeEOhsGY-rRszQjjdsU88jW6/view?usp=drive_link"
+                                    target="_blank">Conservation Economics</a></h3>
+                              <br>
+                              <div class="institute">NPTEL</div>
+                           </div>
+                        </div>
+                     </div>
+
+                     
+
+
+                  </div>
+               </div>
+            </section>
+            <!-- CERTIFICATION SECTION END -->
+
+            <!-- SKILLS SECTION START -->
+            <section class="skills-section" id="skills-section">
+               <div class="container">
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="section-header text-center">
+                           <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">My Skills</h2>
+                           <p class="wow fadeInUp" data-wow-delay=".4s">
+                              Focused on building practical data science and machine learning solutions.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- Skills Filter Buttons -->
+                  <div class="row">
+                     <div class="col-12">
+                        <div class="portfolio-filter text-center wow fadeInUp" data-wow-delay=".3s">
+                           <div class="filter-button-group" id="skill-filters">
+                              <button class="active" data-filter="*">All</button>
+                              <button data-filter=".languages">Languages</button>
+                              <button data-filter=".frameworks">Frameworks & Libraries</button>
+                              <button data-filter=".databases">Databases</button>
+                              <button data-filter=".tools">Tools</button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="skills-widget">
+                           <div class="skill-item languages wow fadeInUp" data-wow-delay=".3s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/python.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Python</p>
+                           </div>
+                           <div class="skill-item frameworks wow fadeInUp" data-wow-delay=".4s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/numpy-1.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>NumPy</p>
+                           </div>
+                           <div class="skill-item frameworks wow fadeInUp" data-wow-delay=".5s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/pandas.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Pandas</p>
+                           </div>
+                           <div class="skill-item frameworks wow fadeInUp" data-wow-delay=".6s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/matplotlib-1.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Matplotlib</p>
+                           </div>
+                       
+                           <div class="skill-item tools wow fadeInUp" data-wow-delay=".13s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/power-bi.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Power BI</p>
+                           </div>
+                           <div class="skill-item tools wow fadeInUp" data-wow-delay=".13s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/tableau-software.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Tableau</p>
+                           </div>
+                           <div class="skill-item tools wow fadeInUp" data-wow-delay=".12s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/excel-4.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Excel</p>
+                           </div>
+                           <div class="skill-item databases wow fadeInUp" data-wow-delay=".10s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/mysql.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>MySQL</p>
+                           </div>
+               
+                     
+                           <div class="skill-item tools wow fadeInUp" data-wow-delay=".9s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/jupyter-ar21.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Jupyter Notebook</p>
+                           </div>
+                           <div class="skill-item tools wow fadeInUp" data-wow-delay=".18s">
+                              <div class="skill-inner">
+                                 <div class="icon-box">
+                                    <img src="assets/img/icons/git-icon.svg" alt="" loading="lazy">
+                                 </div>
+                              </div>
+                              <p>Git</p>
+                           </div>
+                       
+                       
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <!-- SKILLS SECTION END -->
+
+         
+
+
+
+            <!-- Project SECTION START -->
+            <section class="portfolio-section" id="project-section">
+               <div class="container">
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="section-header text-center">
+                           <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">Projects</h2>
+                           <p class="wow fadeInUp" data-wow-delay=".4s">
+                              Below are some projects I have worked on!
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="row">
+                     <div class="col-12">
+                        <div class="portfolio-filter text-center wow fadeInUp" data-wow-delay=".5s">
+                           <div class="filter-button-group" id="project-filters">
+                              <button class="active" data-filter=".featured">Featured</button>
+                              <button data-filter=".ml">Machine Learning</button>
+                              <button data-filter=".dl">Deep Learning</button>
+                              <button data-filter=".data-analysis">Data Analysis</button>
+                              <button data-filter=".python">Python Projects</button>
+                              <button data-filter=".sql">SQL Projects</button>
+                              <button data-filter=".other">Others</button>
+                              <button data-filter="*">All</button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="row">
+                     <div class="col-md-12">
+
+                        <div class="portfolio-box wow fadeInUp" data-wow-delay=".6s">
+                           <div class="portfolio-sizer"></div>
+                           <div class="gutter-sizer"></div>
+
+
+                           <div class="portfolio-item python" data-category="python">
+                              <div class="image-box">
+                                 <img src="" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">Contract Risk Analysis</h3>
+                                 <p>AI-powered contract analysis tool for identifying and assessing potential risks in legal documents using NLP and machine learning techniques.
+                                 </p>
+
+                                 <div class="project-actions">
+                                    <a href="https://github.com/Priyadharshan-0607/Contract-risk" class="btn-github"
+                                       target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                    <a href="" class="btn-live" target="_blank"><i
+                                          class="fa-solid fa-up-right-from-square"></i> Live</a>
+                                 </div>
+                              </div>
+                           </div>
+
+
+
+                           <div class="portfolio-item dl featured" data-category="dl">
+                              <div class="image-box">
+                                 <img src="assets/img/project/Superstore-Sales-Dashboard.png" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">Superstore-Sales-Dashboard</h3>
+                                 <p>Interactive Power BI dashboard providing comprehensive business insights through dynamic visualizations and DAX calculations.</p>
+                                 <div class="project-actions">
+                                    <a href="https://github.com/kindo-tk/EuroSAT-LandCover-Ensemble-CNN"
+                                       class="btn-github" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                 </div>
+                              </div>
+                           </div>
+
+
+                           <div class="portfolio-item data-analysis featured" data-category="data-analysis">
+                              <div class="image-box">
+                                 <img src="assets/img/project/brain.jpeg" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">CT Scan Image Analysis for Stroke Detection</h3>
+                                 <p>Deep learning model using CNN (ResNet-18) for automated stroke detection in CT scan images with Grad-CAM visualization for interpretability.</p>
+                                 <div class="project-actions">
+                                    <a href="https://github.com/Priyadharshan-0607/Brain_Stroke_CT-SCAN_image" class="btn-github"
+                                       target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                    <a href="" class="btn-live"
+                                       target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Live</a>
+                                 </div>
+                              </div>
+                           </div>
+                  
+
+                                               <div class="portfolio-item data-analysis featured" data-category="data-analysis">
+                              <div class="image-box">
+                                 <img src="assets/img/project/contract.jpeg" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">Contract Risk Analysis</h3>
+                                 <p>AI-powered contract analysis tool for identifying and assessing potential risks in legal documents using NLP and machine learning techniques.</p>
+                                 <div class="project-actions">
+                                    <a href="https://github.com/Priyadharshan-0607/Contract-risk" class="btn-github"
+                                       target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                    <a href=""
+                                       class="btn-live" target="_blank"><i class="fa-solid fa-up-right-from-square"></i>
+                                       Live</a>
+                                 </div>
+                              </div>
+                           </div>
+
+
+                          
+
+
+                          
+
+
+                              <div class="portfolio-item ml featured" data-category="ml">
+                              <div class="image-box">
+                                 <img src="assets/img/project/Facebook-Ad-Campaign-Dashboard.png" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">Facebook-Ad-Campaign-Dashboard</h3>
+                                 <p>Comprehensive analytics dashboard for tracking and optimizing Facebook advertising campaigns with performance metrics and ROI analysis.</p>
+                                 <div class="project-actions">
+                                    <a href="https://github.com/Priyadharshan-0607/Facebook-Ad-Campaign-Dashboard"
+                                       class="btn-github" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="portfolio-item ml featured" data-category="ml">
+                              <div class="image-box">
+                                 <img src="assets/img/project/Recipe-Generation-from-Food-Image.jpeg" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">Recipe-Generation-from-Food-Image</h3>
+                                 <p>This innovative application uses advanced deep learning to analyze food images and automatically generate complete cooking recipes. With just a snapshot of a dish, it can create a catchy recipe title, identify all required ingredients, and provide clear step-by-step instructions to help users recreate the meal easily at home.</p>
+                                 <div class="project-actions">
+                                    <a href="https://github.com/Priyadharshan-0607/Recipe-Generation-from-Food-Image?tab=readme-ov-file"
+                                       class="btn-github" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                 </div>
+                              </div>
+                           </div>
+
+                           <div class="portfolio-item ml featured" data-category="ml">
+                              <div class="image-box">
+                                 <img src="assets/img/project/Student-Satisfaction-Survey.jpeg" alt="" loading="lazy">
+                              </div>
+                              <div class="content-box">
+                                 <h3 class="portfolio-title">Student-Satisfaction-Survey</h3>
+                                 <p>The goal of this project is to transform raw student feedback (both numeric ratings and open-ended comments) into meaningful insights. By combining quantitative analysis with qualitative sentiment analysis, this project provides a comprehensive view of student satisfaction and highlights areas for improvement.</p>
+                                 <div class="project-actions">
+                                    <a href="https://github.com/Priyadharshan-0607/Student-Satisfaction-Survey"
+                                       class="btn-github" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                                 </div>
+                              </div>
+                           </div>
+
+
+                           
+
+                           
+
+                           
+
+                        
+
+                          
+
+                          
+
+                           
+
+                          
+
+
+
+                        </div>
+                     </div>
+                  </div>
+            </section>
+            <!-- Project SECTION end -->
+
+
+            <!-- CONTACT SECTION START -->
+            <section class="contact-section" id="contact-section">
+               <div class="container">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">Contact Me</h2>
+                     <p class="wow fadeInUp" data-wow-delay=".4s">
+                        Open to data science internships and entry-level roles. 
+                     </p>
+                  </div>
+                  <div class="row">
+                     <div class="col-lg-5 offset-lg-1 col-md-5 d-flex flex-wrap align-items-center order-1 order-md-2">
+                        <div class="contact-info-list">
+                           <ul class="ul-reset">
+                              <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                 data-wow-delay=".4s">
+                                 <div class="icon-box">
+                                    <i class="flaticon-phone-call"></i>
+                                 </div>
+                                 <div class="text-box">
+                                    <p>Phone</p>
+                                    +91 7395840511
+                                 </div>
+                              </li>
+                              <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                 data-wow-delay=".5s">
+                                 <div class="icon-box">
+                                    <i class="flaticon-mail-inbox-app"></i>
+                                 </div>
+                                 <div class="text-box">
+                                    <p>Email</p>
+                                    <a href="mailto:priyadharshan.p2024@gmail.com">priyadharshan.p2024@gmail.com</a>
+                                 </div>
+                              </li>
+                              <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                 data-wow-delay=".6s">
+                                 <div class="icon-box">
+                                    <i class="flaticon-location"></i>
+                                 </div>
+                                 <div class="text-box">
+                                    <p>Address</p>
+                                    Vellore <br>India
+                                 </div>
+                              </li>
+                              <!-- LinkedIn -->
+                              <li class="d-flex flex-wrap align-items-center position-relative wow fadeInRight"
+                                 data-wow-delay=".7s">
+                                 <div class="icon-box">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                 </div>
+                                 <div class="text-box">
+                                    <p>LinkedIn</p>
+                                    <a href="https://www.linkedin.com/in/priyadharshan-p-0b6794385" target="_blank">Connect
+                                       Now <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                 </div>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <!-- CONTACT SECTION END -->
+
+
+
+
+   </main>
+
+   <!-- FOOTER AREA START -->
+   <footer class="tj-footer-area">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-12 text-center">
+               <div class="footer-logo-box">
+                  <a href="#"><img src="assets/img/logo/logo.webp" alt="" loading="lazy"></a>
+               </div>
+               <div class="footer-menu">
+                  <nav>
+                     <ul>
+                        <li><a href="#about-section">About</a></li>
+                        <li><a href="#resume-section">Resume</a></li>
+                        <li><a href="#certification-section">Certifications</a></li>
+                        <li><a href="#skills-section">Skills</a></li>
+                        <li><a href="#project-section">Projects</a></li>
+                        <li><a href="#contact-section">Contact</a></li>
+                     </ul>
+                  </nav>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!-- FOOTER AREA END -->
+
+   <!-- CSS here -->
+   <script src="assets/js/jquery.min.js"></script>
+   <script src="assets/js/bootstrap.bundle.min.js"></script>
+   <script src="assets/js/backToTop.js"></script>
+   <script src="assets/js/smooth-scroll.js"></script>
+   <script src="assets/js/appear.min.js"></script>
+   <script src="assets/js/wow.min.js"></script>
+   <script src="assets/js/gsap.min.js"></script>
+   <script src="assets/js/one-page-nav.js"></script>
+   <script src="assets/js/imagesloaded-pkgd.js"></script>
+   <script src="assets/js/isotope.pkgd.min.js"></script>
+   <script src="assets/js/odometer.min.js"></script>
+   <script src="assets/js/main.js"></script>
+</body>
+
+</html>
